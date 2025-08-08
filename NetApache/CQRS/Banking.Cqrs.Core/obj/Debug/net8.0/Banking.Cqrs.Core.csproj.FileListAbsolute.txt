@@ -9,3 +9,4 @@
 /home/velkin/Escritorio/event_source/NetApache/CQRS/Banking.Cqrs.Core/obj/Debug/net8.0/refint/Banking.Cqrs.Core.dll
 /home/velkin/Escritorio/event_source/NetApache/CQRS/Banking.Cqrs.Core/obj/Debug/net8.0/Banking.Cqrs.Core.pdb
 /home/velkin/Escritorio/event_source/NetApache/CQRS/Banking.Cqrs.Core/obj/Debug/net8.0/ref/Banking.Cqrs.Core.dll
+/home/velkin/Escritorio/event_source/NetApache/CQRS/Banking.Cqrs.Core/obj/Debug/net8.0/Banking.Cqrs.Core.csproj.AssemblyReference.cache

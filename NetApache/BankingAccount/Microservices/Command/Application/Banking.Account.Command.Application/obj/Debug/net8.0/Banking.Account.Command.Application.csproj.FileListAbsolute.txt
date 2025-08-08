@@ -1,0 +1,17 @@
+/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Application/Banking.Account.Command.Application/bin/Debug/net8.0/Banking.Account.Command.Application.deps.json
+/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Application/Banking.Account.Command.Application/bin/Debug/net8.0/Banking.Account.Command.Application.dll
+/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Application/Banking.Account.Command.Application/bin/Debug/net8.0/Banking.Account.Command.Application.pdb
+/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Application/Banking.Account.Command.Application/bin/Debug/net8.0/Banking.Account.Command.Domain.dll
+/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Application/Banking.Account.Command.Application/bin/Debug/net8.0/Banking.Cqrs.Core.dll
+/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Application/Banking.Account.Command.Application/bin/Debug/net8.0/Banking.Account.Command.Domain.pdb
+/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Application/Banking.Account.Command.Application/bin/Debug/net8.0/Banking.Cqrs.Core.pdb
+/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Application/Banking.Account.Command.Application/obj/Debug/net8.0/Banking.Account.Command.Application.csproj.AssemblyReference.cache
+/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Application/Banking.Account.Command.Application/obj/Debug/net8.0/Banking.Account.Command.Application.GeneratedMSBuildEditorConfig.editorconfig
+/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Application/Banking.Account.Command.Application/obj/Debug/net8.0/Banking.Account.Command.Application.AssemblyInfoInputs.cache
+/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Application/Banking.Account.Command.Application/obj/Debug/net8.0/Banking.Account.Command.Application.AssemblyInfo.cs
+/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Application/Banking.Account.Command.Application/obj/Debug/net8.0/Banking.Account.Command.Application.csproj.CoreCompileInputs.cache
+/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Application/Banking.Account.Command.Application/obj/Debug/net8.0/Banking..1491BD17.Up2Date
+/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Application/Banking.Account.Command.Application/obj/Debug/net8.0/Banking.Account.Command.Application.dll
+/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Application/Banking.Account.Command.Application/obj/Debug/net8.0/refint/Banking.Account.Command.Application.dll
+/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Application/Banking.Account.Command.Application/obj/Debug/net8.0/Banking.Account.Command.Application.pdb
+/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Application/Banking.Account.Command.Application/obj/Debug/net8.0/ref/Banking.Account.Command.Application.dll
