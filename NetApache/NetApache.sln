@@ -3,6 +3,20 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "CQRS", "CQRS", "{1EFA0FFE-3D30-4A66-BCDF-0568D9B0C055}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Banking.Cqrs.Core", "CQRS\Banking.Cqrs.Core\Banking.Cqrs.Core.csproj", "{B4012020-0959-4921-BFA4-08918228FDA3}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "BankingAccount", "BankingAccount", "{E13B5F15-D658-48F9-8487-391FCD3792CE}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Microservices", "Microservices", "{0F0D11EE-A3CE-424C-8511-62F563DAA180}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Command", "Command", "{E33F27BE-DA37-4427-9CA4-69611C4193ED}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Domain", "Domain", "{A4669DBD-A127-4F96-A27B-4659D7F132FD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Banking.Account.Command.Domain", "BankingAccount\Microservices\Command\Domain\Banking.Account.Command.Domain\Banking.Account.Command.Domain.csproj", "{6AB2CA3E-8829-43B1-8AEB-85573F5D3099}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -10,5 +24,22 @@ Global
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B4012020-0959-4921-BFA4-08918228FDA3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4012020-0959-4921-BFA4-08918228FDA3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4012020-0959-4921-BFA4-08918228FDA3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4012020-0959-4921-BFA4-08918228FDA3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6AB2CA3E-8829-43B1-8AEB-85573F5D3099}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6AB2CA3E-8829-43B1-8AEB-85573F5D3099}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6AB2CA3E-8829-43B1-8AEB-85573F5D3099}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6AB2CA3E-8829-43B1-8AEB-85573F5D3099}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{B4012020-0959-4921-BFA4-08918228FDA3} = {1EFA0FFE-3D30-4A66-BCDF-0568D9B0C055}
+		{0F0D11EE-A3CE-424C-8511-62F563DAA180} = {E13B5F15-D658-48F9-8487-391FCD3792CE}
+		{E33F27BE-DA37-4427-9CA4-69611C4193ED} = {0F0D11EE-A3CE-424C-8511-62F563DAA180}
+		{A4669DBD-A127-4F96-A27B-4659D7F132FD} = {E33F27BE-DA37-4427-9CA4-69611C4193ED}
+		{6AB2CA3E-8829-43B1-8AEB-85573F5D3099} = {A4669DBD-A127-4F96-A27B-4659D7F132FD}
 	EndGlobalSection
 EndGlobal

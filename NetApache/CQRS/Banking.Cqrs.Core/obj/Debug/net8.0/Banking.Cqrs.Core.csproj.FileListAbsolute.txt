@@ -1,0 +1,11 @@
+/home/velkin/Escritorio/event_source/NetApache/CQRS/Banking.Cqrs.Core/bin/Debug/net8.0/Banking.Cqrs.Core.deps.json
+/home/velkin/Escritorio/event_source/NetApache/CQRS/Banking.Cqrs.Core/bin/Debug/net8.0/Banking.Cqrs.Core.dll
+/home/velkin/Escritorio/event_source/NetApache/CQRS/Banking.Cqrs.Core/bin/Debug/net8.0/Banking.Cqrs.Core.pdb
+/home/velkin/Escritorio/event_source/NetApache/CQRS/Banking.Cqrs.Core/obj/Debug/net8.0/Banking.Cqrs.Core.GeneratedMSBuildEditorConfig.editorconfig
+/home/velkin/Escritorio/event_source/NetApache/CQRS/Banking.Cqrs.Core/obj/Debug/net8.0/Banking.Cqrs.Core.AssemblyInfoInputs.cache
+/home/velkin/Escritorio/event_source/NetApache/CQRS/Banking.Cqrs.Core/obj/Debug/net8.0/Banking.Cqrs.Core.AssemblyInfo.cs
+/home/velkin/Escritorio/event_source/NetApache/CQRS/Banking.Cqrs.Core/obj/Debug/net8.0/Banking.Cqrs.Core.csproj.CoreCompileInputs.cache
+/home/velkin/Escritorio/event_source/NetApache/CQRS/Banking.Cqrs.Core/obj/Debug/net8.0/Banking.Cqrs.Core.dll
+/home/velkin/Escritorio/event_source/NetApache/CQRS/Banking.Cqrs.Core/obj/Debug/net8.0/refint/Banking.Cqrs.Core.dll
+/home/velkin/Escritorio/event_source/NetApache/CQRS/Banking.Cqrs.Core/obj/Debug/net8.0/Banking.Cqrs.Core.pdb
+/home/velkin/Escritorio/event_source/NetApache/CQRS/Banking.Cqrs.Core/obj/Debug/net8.0/ref/Banking.Cqrs.Core.dll
