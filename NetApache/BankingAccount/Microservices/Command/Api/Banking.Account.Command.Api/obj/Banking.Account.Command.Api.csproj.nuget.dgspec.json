@@ -1,0 +1,363 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Api/Banking.Account.Command.Api/Banking.Account.Command.Api.csproj": {}
+  },
+  "projects": {
+    "/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Api/Banking.Account.Command.Api/Banking.Account.Command.Api.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Api/Banking.Account.Command.Api/Banking.Account.Command.Api.csproj",
+        "projectName": "Banking.Account.Command.Api",
+        "projectPath": "/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Api/Banking.Account.Command.Api/Banking.Account.Command.Api.csproj",
+        "packagesPath": "/home/velkin/.nuget/packages/",
+        "outputPath": "/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Api/Banking.Account.Command.Api/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/velkin/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Infrastructure/Banking.Account.Command.Infrastructure/Banking.Account.Command.Infrastructure.csproj": {
+                "projectPath": "/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Infrastructure/Banking.Account.Command.Infrastructure/Banking.Account.Command.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MediatR": {
+              "target": "Package",
+              "version": "[13.0.0, )"
+            },
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[8.0.3, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.4.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/opt/net/dotnet-8/sdk/8.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Application/Banking.Account.Command.Application/Banking.Account.Command.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Application/Banking.Account.Command.Application/Banking.Account.Command.Application.csproj",
+        "projectName": "Banking.Account.Command.Application",
+        "projectPath": "/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Application/Banking.Account.Command.Application/Banking.Account.Command.Application.csproj",
+        "packagesPath": "/home/velkin/.nuget/packages/",
+        "outputPath": "/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Application/Banking.Account.Command.Application/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/velkin/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Domain/Banking.Account.Command.Domain/Banking.Account.Command.Domain.csproj": {
+                "projectPath": "/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Domain/Banking.Account.Command.Domain/Banking.Account.Command.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/opt/net/dotnet-8/sdk/8.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Domain/Banking.Account.Command.Domain/Banking.Account.Command.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Domain/Banking.Account.Command.Domain/Banking.Account.Command.Domain.csproj",
+        "projectName": "Banking.Account.Command.Domain",
+        "projectPath": "/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Domain/Banking.Account.Command.Domain/Banking.Account.Command.Domain.csproj",
+        "packagesPath": "/home/velkin/.nuget/packages/",
+        "outputPath": "/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Domain/Banking.Account.Command.Domain/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/velkin/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/velkin/Escritorio/event_source/NetApache/CQRS/Banking.Cqrs.Core/Banking.Cqrs.Core.csproj": {
+                "projectPath": "/home/velkin/Escritorio/event_source/NetApache/CQRS/Banking.Cqrs.Core/Banking.Cqrs.Core.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/opt/net/dotnet-8/sdk/8.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Infrastructure/Banking.Account.Command.Infrastructure/Banking.Account.Command.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Infrastructure/Banking.Account.Command.Infrastructure/Banking.Account.Command.Infrastructure.csproj",
+        "projectName": "Banking.Account.Command.Infrastructure",
+        "projectPath": "/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Infrastructure/Banking.Account.Command.Infrastructure/Banking.Account.Command.Infrastructure.csproj",
+        "packagesPath": "/home/velkin/.nuget/packages/",
+        "outputPath": "/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Infrastructure/Banking.Account.Command.Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/velkin/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Application/Banking.Account.Command.Application/Banking.Account.Command.Application.csproj": {
+                "projectPath": "/home/velkin/Escritorio/event_source/NetApache/BankingAccount/Microservices/Command/Application/Banking.Account.Command.Application/Banking.Account.Command.Application.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Confluent.Kafka": {
+              "target": "Package",
+              "version": "[2.11.0, )"
+            },
+            "Microsoft.Extensions.Configuration.Abstractions": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "Microsoft.Extensions.Options": {
+              "target": "Package",
+              "version": "[9.0.8, )"
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/opt/net/dotnet-8/sdk/8.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/home/velkin/Escritorio/event_source/NetApache/CQRS/Banking.Cqrs.Core/Banking.Cqrs.Core.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/velkin/Escritorio/event_source/NetApache/CQRS/Banking.Cqrs.Core/Banking.Cqrs.Core.csproj",
+        "projectName": "Banking.Cqrs.Core",
+        "projectPath": "/home/velkin/Escritorio/event_source/NetApache/CQRS/Banking.Cqrs.Core/Banking.Cqrs.Core.csproj",
+        "packagesPath": "/home/velkin/.nuget/packages/",
+        "outputPath": "/home/velkin/Escritorio/event_source/NetApache/CQRS/Banking.Cqrs.Core/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/velkin/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "MediatR": {
+              "target": "Package",
+              "version": "[13.0.0, )"
+            },
+            "MongoDB.Bson": {
+              "target": "Package",
+              "version": "[3.4.2, )"
+            },
+            "MongoDB.Driver": {
+              "target": "Package",
+              "version": "[3.4.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/opt/net/dotnet-8/sdk/8.0.203/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
