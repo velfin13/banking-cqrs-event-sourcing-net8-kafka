@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Banking.Account.Command.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+957571ea3a32dfeba66d7f14b0b02267ae6b4ef1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+78d8fb95042311322b475c28ffe121c5a7cc3490")]
 [assembly: System.Reflection.AssemblyProductAttribute("Banking.Account.Command.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Banking.Account.Command.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
