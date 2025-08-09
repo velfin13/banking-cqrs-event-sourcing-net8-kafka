@@ -12,7 +12,8 @@ builder.Services.AddSwaggerGen();
 
 builder.Services.Configure<KafkaSettings>(builder.Configuration.GetSection("KafkaSettings"));
 builder.Services.AddInfrastructureServices(builder.Configuration);
-builder.Services.AddSingleton<IHostedService, BankAccountConsumerService>();
+// builder.Services.AddSingleton<IHostedService, BankAccountConsumerService>();
+builder.Services.AddHostedService<BankAccountConsumerService>();
 
 var app = builder.Build();
 

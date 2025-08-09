@@ -1,0 +1,10 @@
+dotnet ef migrations add NombreMigracion \
+  --project BankingAccount/Microservices/Query/Infrastructure/Banking.Account.Query.Infrastructure \
+  --startup-project BankingAccount/Microservices/Query/Api/Banking.Account.Query.Api
+
+
+
+dotnet ef database update \
+  --project BankingAccount/Microservices/Query/Infrastructure/Banking.Account.Query.Infrastructure \
+  --startup-project BankingAccount/Microservices/Query/Api/Banking.Account.Query.Api
+

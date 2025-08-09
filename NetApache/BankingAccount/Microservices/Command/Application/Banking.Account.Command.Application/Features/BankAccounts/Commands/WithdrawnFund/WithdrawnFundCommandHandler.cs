@@ -15,7 +15,7 @@ namespace Banking.Account.Command.Application.Features.BankAccounts.Commands.Wit
         public async Task<bool> Handle(WithdrawnFundCommand request, CancellationToken cancellationToken)
         {
             var aggregate = await _eventSourcingHandler.GetById(request.Id);
-            aggregate.Withdraw(request.Ammount);
+            aggregate.Withdraw(request.Amount);
             await _eventSourcingHandler.Save(aggregate);
             return true;
         }

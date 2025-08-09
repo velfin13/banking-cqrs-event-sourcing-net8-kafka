@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Banking.Cqrs.Core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+26eb162344cfc982dfccd641758bf533c8c742f5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+be0f661da568bcb50e3726f9497db552c6b61059")]
 [assembly: System.Reflection.AssemblyProductAttribute("Banking.Cqrs.Core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Banking.Cqrs.Core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

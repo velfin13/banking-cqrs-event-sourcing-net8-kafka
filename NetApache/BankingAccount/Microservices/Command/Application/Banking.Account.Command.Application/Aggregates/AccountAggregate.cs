@@ -41,7 +41,7 @@ namespace Banking.Account.Command.Application.Aggregates
 
             Balance += amount;
 
-            var depositEvent = new FoundsDepositedEvent(Id)
+            var depositEvent = new FundsDepositedEvent(Id)
             {
                 Id = Id,
                 Amount = amount
@@ -50,7 +50,7 @@ namespace Banking.Account.Command.Application.Aggregates
             RaiseEvent(depositEvent);
         }
 
-        public void Apply(FoundsDepositedEvent @event)
+        public void Apply(FundsDepositedEvent @event)
         {
             Id = @event.Id;
             Balance += @event.Amount;

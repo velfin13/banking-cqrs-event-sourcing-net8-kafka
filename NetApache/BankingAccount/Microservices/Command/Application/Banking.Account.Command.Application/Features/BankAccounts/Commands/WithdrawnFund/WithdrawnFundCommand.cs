@@ -5,6 +5,6 @@ namespace Banking.Account.Command.Application.Features.BankAccounts.Commands.Wit
     public class WithdrawnFundCommand : IRequest<bool>
     {
         public string Id { get; set; } = string.Empty;
-        public double Ammount { get; set; }
+        public double Amount { get; set; }
     }
 }

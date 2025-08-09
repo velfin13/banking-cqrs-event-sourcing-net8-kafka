@@ -19,7 +19,7 @@ namespace Banking.Account.Command.Infrastructure
             BsonClassMap.RegisterClassMap<BaseEvent>();
             BsonClassMap.RegisterClassMap<AccountOpenedEvent>();
             BsonClassMap.RegisterClassMap<AccountClosedEvent>();
-            BsonClassMap.RegisterClassMap<FoundsDepositedEvent>();
+            BsonClassMap.RegisterClassMap<FundsDepositedEvent>();
             BsonClassMap.RegisterClassMap<FundsWithdrawnEvent>();
 
             services.AddScoped(typeof(IMongoRepository<>), typeof(MongoRepository<>));

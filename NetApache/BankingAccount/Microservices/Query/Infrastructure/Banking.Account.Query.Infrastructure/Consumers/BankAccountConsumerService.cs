@@ -12,112 +12,115 @@ namespace Banking.Account.Query.Infrastructure.Consumers
 {
     public class BankAccountConsumerService : IHostedService
     {
-        private readonly IBankAccountRepository _bankAccountRepository;
-        public KafkaSettings _kafkaSetting { get; }
+        private readonly IServiceScopeFactory _scopeFactory;
+        public KafkaSettings KafkaSettings { get; }
 
-        public BankAccountConsumerService(IServiceScopeFactory factory)
+        public BankAccountConsumerService(IServiceScopeFactory scopeFactory)
         {
-            _bankAccountRepository = factory.CreateScope().ServiceProvider.GetRequiredService<IBankAccountRepository>();
-            _kafkaSetting = (factory.CreateScope().ServiceProvider.GetRequiredService<IOptions<KafkaSettings>>()).Value;
+            _scopeFactory = scopeFactory;
+            using var scope = _scopeFactory.CreateScope();
+            KafkaSettings = scope.ServiceProvider.GetRequiredService<IOptions<KafkaSettings>>().Value;
         }
 
         public Task StartAsync(CancellationToken cancellationToken)
         {
+            Console.WriteLine($"[Kafka] BootstrapServers = {KafkaSettings.Hostname}:{KafkaSettings.Port}");
+
             var config = new ConsumerConfig
             {
-                GroupId = _kafkaSetting.GroupId,
-                BootstrapServers = $"{_kafkaSetting.Hostname}:{_kafkaSetting.Port}",
+                GroupId = KafkaSettings.GroupId,
+                BootstrapServers = $"{KafkaSettings.Hostname}:{KafkaSettings.Port}",
                 AutoOffsetReset = AutoOffsetReset.Earliest
             };
 
-            try
+            var topics = new[]
             {
-                using (var consumerBuilder = new ConsumerBuilder<Ignore, string>(config).Build())
+                typeof(AccountOpenedEvent).Name,
+                typeof(AccountClosedEvent).Name,
+                typeof(FundsDepositedEvent).Name,
+                typeof(FundsWithdrawnEvent).Name
+            };
+
+            _ = Task.Run(() =>
+            {
+                using var consumer = new ConsumerBuilder<Ignore, string>(config).Build();
+                consumer.Subscribe(topics);
+
+                try
                 {
-                    var bankTopics = new string[]
+                    while (!cancellationToken.IsCancellationRequested)
                     {
-                        typeof(AccountOpenedEvent).Name,
-                        typeof(AccountClosedEvent).Name,
-                        typeof(FoundsDepositedEvent).Name,
-                        typeof(FundsWithdrawnEvent).Name,
-                    };
+                        var cr = consumer.Consume(cancellationToken);
+                        Console.WriteLine($"[Kafka] Consumed Topic={cr.Topic}, Partition={cr.Partition}, Offset={cr.Offset}");
 
-                    consumerBuilder.Subscribe(bankTopics);
-                    var cancelToken = new CancellationTokenSource();
-
-                    try
-                    {
-                        while (true)
+                        switch (cr.Topic)
                         {
-                            var consumer = consumerBuilder.Consume(cancelToken.Token);
-
-                            if (consumer.Topic == typeof(AccountOpenedEvent).Name)
+                            case var t when t == typeof(AccountOpenedEvent).Name:
                             {
-                                var accountOpenedEvent = JsonConvert.DeserializeObject<AccountOpenedEvent>(consumer.Message.Value);
+                                var evt = JsonConvert.DeserializeObject<AccountOpenedEvent>(cr.Message.Value)!;
+                                using var scope = _scopeFactory.CreateScope();
+                                var repo = scope.ServiceProvider.GetRequiredService<IBankAccountRepository>();
 
                                 var bankAccount = new BankAccount
                                 {
-                                    Identifier = accountOpenedEvent!.Id,
-                                    AccountHolder = accountOpenedEvent!.AccountHolder,
-                                    AccountType = accountOpenedEvent!.AccountType,
-                                    Balance = accountOpenedEvent!.OpeningBalance,
-                                    CreationDate = accountOpenedEvent!.CreatedDate,
+                                    Identifier = evt.Id,
+                                    AccountHolder = evt.AccountHolder,
+                                    AccountType = evt.AccountType,
+                                    Balance = evt.OpeningBalance,
+                                    CreationDate = evt.CreatedDate
                                 };
-                                _bankAccountRepository.AddAsync(bankAccount).Wait();
+                                repo.AddAsync(bankAccount).Wait();
+                                break;
                             }
 
-                            if (consumer.Topic == typeof(AccountClosedEvent).Name)
+                            case var t when t == typeof(AccountClosedEvent).Name:
                             {
-                                var accountCloseEvent = JsonConvert.DeserializeObject<AccountClosedEvent>(consumer.Message.Value);
-
-                                _bankAccountRepository.DeleteByIdentifier(accountCloseEvent!.Id).Wait();
+                                var evt = JsonConvert.DeserializeObject<AccountClosedEvent>(cr.Message.Value)!;
+                                using var scope = _scopeFactory.CreateScope();
+                                var repo = scope.ServiceProvider.GetRequiredService<IBankAccountRepository>();
+                                repo.DeleteByIdentifier(evt.Id).Wait();
+                                break;
                             }
 
-                            if (consumer.Topic == typeof(FoundsDepositedEvent).Name)
+                            case var t when t == typeof(FundsDepositedEvent).Name:
                             {
-                                var foundsDepositedEvent = JsonConvert.DeserializeObject<FoundsDepositedEvent>(consumer.Message.Value);
-                                var bankAccount = new BankAccount
-                                {
-                                    Identifier = foundsDepositedEvent!.Id,
-                                    Balance = foundsDepositedEvent!.Amount,
-                                };
-
-                                _bankAccountRepository.DepositBankAccountByIdentifier(bankAccount).Wait();
+                                var evt = JsonConvert.DeserializeObject<FundsDepositedEvent>(cr.Message.Value)!;
+                                using var scope = _scopeFactory.CreateScope();
+                                var repo = scope.ServiceProvider.GetRequiredService<IBankAccountRepository>();
+                                var bankAccount = new BankAccount { Identifier = evt.Id, Balance = evt.Amount };
+                                repo.DepositBankAccountByIdentifier(bankAccount).Wait();
+                                break;
                             }
 
-                            if (consumer.Topic == typeof(FundsWithdrawnEvent).Name)
+                            case var t when t == typeof(FundsWithdrawnEvent).Name:
                             {
-                                var fundsWithdrawnEvent = JsonConvert.DeserializeObject<FundsWithdrawnEvent>(consumer.Message.Value);
-                                var bankAccount = new BankAccount
-                                {
-                                    Identifier = fundsWithdrawnEvent!.Id,
-                                    Balance = fundsWithdrawnEvent!.Amount,
-                                };
-
-                                _bankAccountRepository.WithdrawnBankAccountByIdentifier(bankAccount).Wait();
+                                var evt = JsonConvert.DeserializeObject<FundsWithdrawnEvent>(cr.Message.Value)!;
+                                using var scope = _scopeFactory.CreateScope();
+                                var repo = scope.ServiceProvider.GetRequiredService<IBankAccountRepository>();
+                                var bankAccount = new BankAccount { Identifier = evt.Id, Balance = evt.Amount };
+                                repo.WithdrawnBankAccountByIdentifier(bankAccount).Wait();
+                                break;
                             }
                         }
                     }
-                    catch (OperationCanceledException)
-                    {
-
-                        consumerBuilder.Close();
-                    }
                 }
-
-            }
-            catch (Exception ex)
-            {
-
-                System.Diagnostics.Debug.WriteLine(ex.Message);
-            }
+                catch (OperationCanceledException)
+                {
+                    // apagado normal
+                }
+                catch (Exception ex)
+                {
+                    Console.WriteLine($"[Kafka] Error: {ex}");
+                }
+                finally
+                {
+                    consumer.Close();
+                }
+            }, cancellationToken);
 
             return Task.CompletedTask;
         }
 
-        public Task StopAsync(CancellationToken cancellationToken)
-        {
-            return Task.CompletedTask;
-        }
+        public Task StopAsync(CancellationToken cancellationToken) => Task.CompletedTask;
     }
 }

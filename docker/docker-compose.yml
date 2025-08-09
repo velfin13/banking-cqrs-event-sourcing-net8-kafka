@@ -22,8 +22,9 @@ services:
       KAFKA_CFG_INTER_BROKER_LISTENER_NAME: INTERNAL
       KAFKA_CFG_AUTO_CREATE_TOPICS_ENABLE: 'true'
       ALLOW_PLAINTEXT_LISTENER: 'yes'
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "true"
     ports:
-      - "9092:9092"
+      # - "9092:9092"
       - "29092:29092"
     volumes:
       - kafka_data1:/bitnami/kafka
@@ -47,9 +48,9 @@ services:
     image: mysql:8.0.4
     restart: always
     environment:
-      MYSQL_DATABASE: 'db'
+      MYSQL_DATABASE: 'bankingAccount'
       MYSQL_USER: 'velkin'
-      MYSQL_PASSWORD: 'Passw0rd2023$$'
+      MYSQL_PASSWORD: 'Passw0rd2023.'
       MYSQL_ROOT_PASSWORD: 'Passw0rd2023.'
     ports:
       - '3306:3306'
