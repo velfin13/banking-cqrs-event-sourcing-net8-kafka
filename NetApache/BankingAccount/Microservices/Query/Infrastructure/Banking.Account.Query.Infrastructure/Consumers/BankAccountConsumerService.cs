@@ -13,12 +13,12 @@ namespace Banking.Account.Query.Infrastructure.Consumers
     public class BankAccountConsumerService : IHostedService
     {
         private readonly IBankAccountRepository _bankAccountRepository;
-        public KafkaSetting _kafkaSetting { get; }
+        public KafkaSettings _kafkaSetting { get; }
 
         public BankAccountConsumerService(IServiceScopeFactory factory)
         {
             _bankAccountRepository = factory.CreateScope().ServiceProvider.GetRequiredService<IBankAccountRepository>();
-            _kafkaSetting = (factory.CreateScope().ServiceProvider.GetRequiredService<IOptions<KafkaSetting>>()).Value;
+            _kafkaSetting = (factory.CreateScope().ServiceProvider.GetRequiredService<IOptions<KafkaSettings>>()).Value;
         }
 
         public Task StartAsync(CancellationToken cancellationToken)

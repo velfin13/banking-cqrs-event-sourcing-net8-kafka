@@ -43,6 +43,14 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Infrastructure", "Infrastru
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Banking.Account.Query.Infrastructure", "BankingAccount\Microservices\Query\Infrastructure\Banking.Account.Query.Infrastructure\Banking.Account.Query.Infrastructure.csproj", "{CE0D5425-E20F-4565-AAC0-665B1590B78E}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Api", "Api", "{9B8E2649-A987-41B7-B13F-C953360A6D1D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Banking.Account.Query.Api", "BankingAccount\Microservices\Query\Api\Banking.Account.Query.Api\Banking.Account.Query.Api.csproj", "{41284442-7ED9-4867-AC91-BB36C50D996B}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Consumer", "Consumer", "{883007B3-2C53-4ACB-92B1-46495290640D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Banking.Account.Query.Consumer", "BankingAccount\Microservices\Query\Consumer\Banking.Account.Query.Consumer\Banking.Account.Query.Consumer.csproj", "{100DCAFB-011E-44EF-B64F-80C8E843D31D}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -84,6 +92,14 @@ Global
 		{CE0D5425-E20F-4565-AAC0-665B1590B78E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{CE0D5425-E20F-4565-AAC0-665B1590B78E}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{CE0D5425-E20F-4565-AAC0-665B1590B78E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{41284442-7ED9-4867-AC91-BB36C50D996B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{41284442-7ED9-4867-AC91-BB36C50D996B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{41284442-7ED9-4867-AC91-BB36C50D996B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{41284442-7ED9-4867-AC91-BB36C50D996B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{100DCAFB-011E-44EF-B64F-80C8E843D31D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{100DCAFB-011E-44EF-B64F-80C8E843D31D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{100DCAFB-011E-44EF-B64F-80C8E843D31D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{100DCAFB-011E-44EF-B64F-80C8E843D31D}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{B4012020-0959-4921-BFA4-08918228FDA3} = {1EFA0FFE-3D30-4A66-BCDF-0568D9B0C055}
@@ -104,5 +120,9 @@ Global
 		{F27BE702-025B-4CA2-B7C6-79698E508809} = {8DE7F47A-A463-4ADB-A9B8-CC5B1E4F98C4}
 		{FCCAC22A-6372-48F1-92AE-4CC0D1AD9221} = {5DA87C71-7948-4E09-92F7-940F6E3A481F}
 		{CE0D5425-E20F-4565-AAC0-665B1590B78E} = {FCCAC22A-6372-48F1-92AE-4CC0D1AD9221}
+		{9B8E2649-A987-41B7-B13F-C953360A6D1D} = {5DA87C71-7948-4E09-92F7-940F6E3A481F}
+		{41284442-7ED9-4867-AC91-BB36C50D996B} = {9B8E2649-A987-41B7-B13F-C953360A6D1D}
+		{883007B3-2C53-4ACB-92B1-46495290640D} = {5DA87C71-7948-4E09-92F7-940F6E3A481F}
+		{100DCAFB-011E-44EF-B64F-80C8E843D31D} = {883007B3-2C53-4ACB-92B1-46495290640D}
 	EndGlobalSection
 EndGlobal

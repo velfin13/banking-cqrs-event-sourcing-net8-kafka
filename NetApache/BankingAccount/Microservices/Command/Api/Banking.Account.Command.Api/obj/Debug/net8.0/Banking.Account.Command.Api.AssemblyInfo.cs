@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Banking.Account.Command.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+72ccfa54845194788625af2a62bdbd63b7c178ba")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+26eb162344cfc982dfccd641758bf533c8c742f5")]
 [assembly: System.Reflection.AssemblyProductAttribute("Banking.Account.Command.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Banking.Account.Command.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
